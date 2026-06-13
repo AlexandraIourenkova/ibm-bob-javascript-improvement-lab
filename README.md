@@ -34,7 +34,6 @@ the search box.
 - `server.js`: dependency-free local development server
 - `package.json`: project commands
 - `LAB_GUIDE.md`: complete handout with prerequisites, prompts, and verification
-- `BOB_PROMPTS.md`: prompts collected for convenient copying
 
 ## Important
 

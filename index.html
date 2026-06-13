@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Service Desk Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">ACME SUPPORT OPERATIONS</p>
+        <h1>Service Desk Dashboard</h1>
+      </div>
+      <span class="demo-badge">Improvement lab starter</span>
+    </header>
+
+    <nav class="tabs" aria-label="Dashboard sections">
+      <button class="tab active" type="button">Tickets</button>
+      <!-- Extension task: ask IBM Bob to add a Team Summary tab here. -->
+    </nav>
+
+    <main>
+      <section class="status-panel" aria-live="polite">
+        <div>
+          <span class="label">Application status</span>
+          <strong id="status">Waiting to load data</strong>
+        </div>
+        <button id="loadButton" class="primary-button" type="button">
+          Load dashboard
+        </button>
+      </section>
+
+      <section class="metrics" aria-label="Performance measurements">
+        <article>
+          <span>Data loading</span>
+          <strong id="loadMetric">-</strong>
+        </article>
+        <article>
+          <span>Rendering</span>
+          <strong id="renderMetric">-</strong>
+        </article>
+        <article>
+          <span>Last search</span>
+          <strong id="searchMetric">-</strong>
+        </article>
+      </section>
+
+      <section class="summary" aria-label="Ticket summary">
+        <article>
+          <span>Total tickets</span>
+          <strong id="totalCount">0</strong>
+        </article>
+        <article>
+          <span>Open</span>
+          <strong id="openCount">0</strong>
+        </article>
+        <article>
+          <span>Critical</span>
+          <strong id="criticalCount">0</strong>
+        </article>
+      </section>
+
+      <section class="ticket-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">LIVE QUEUE</p>
+            <h2>Customer tickets</h2>
+          </div>
+          <label class="search-field">
+            <span>Search tickets</span>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Try typing: payment"
+              disabled
+            />
+          </label>
+        </div>
+        <p id="resultMessage" class="result-message">
+          Load the dashboard to display tickets.
+        </p>
+        <div id="ticketList" class="ticket-list"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

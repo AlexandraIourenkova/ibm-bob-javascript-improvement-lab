@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+npm-debug.log*
+.idea/
+
+# Presenter-only documents are kept locally but are not published.
+PRESENTER_GUIDE.md
+PREREQUISITES.md

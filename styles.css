@@ -1,0 +1,273 @@
+:root {
+  color-scheme: light;
+  --ink: #17212f;
+  --muted: #657286;
+  --line: #dce2ea;
+  --surface: #ffffff;
+  --background: #f4f7fb;
+  --blue: #0f62fe;
+  --blue-dark: #0043ce;
+  --red: #da1e28;
+  --amber: #f1c21b;
+  --green: #198038;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--background);
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 112px;
+  padding: 24px clamp(24px, 6vw, 88px);
+  color: white;
+  background: linear-gradient(120deg, #001d6c, #0f62fe 68%, #4589ff);
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0;
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+}
+
+h2 {
+  margin-bottom: 0;
+}
+
+.eyebrow {
+  margin-bottom: 6px;
+  color: inherit;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+}
+
+.demo-badge {
+  padding: 8px 12px;
+  border: 1px solid rgb(255 255 255 / 45%);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 12%);
+  font-size: 0.82rem;
+}
+
+.tabs {
+  padding: 0 clamp(24px, 6vw, 88px);
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.tab {
+  padding: 16px 4px 13px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  color: var(--muted);
+  background: transparent;
+  cursor: pointer;
+}
+
+.tab + .tab {
+  margin-left: 28px;
+}
+
+.tab.active {
+  border-color: var(--blue);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+main {
+  width: min(1180px, calc(100% - 40px));
+  margin: 28px auto 60px;
+}
+
+.status-panel,
+.ticket-panel,
+.metrics article,
+.summary article {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 8px 24px rgb(18 42 66 / 5%);
+}
+
+.status-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 20px;
+}
+
+.label,
+.metrics span,
+.summary span,
+.search-field span {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.primary-button {
+  min-width: 160px;
+  padding: 12px 18px;
+  border: 0;
+  color: white;
+  background: var(--blue);
+  cursor: pointer;
+}
+
+.primary-button:hover {
+  background: var(--blue-dark);
+}
+
+.primary-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.metrics,
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 14px 0;
+}
+
+.metrics article,
+.summary article {
+  padding: 18px 20px;
+}
+
+.metrics strong,
+.summary strong {
+  font-size: 1.35rem;
+}
+
+.ticket-panel {
+  min-height: 360px;
+  padding: 24px;
+}
+
+.panel-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 18px;
+}
+
+.panel-heading .eyebrow {
+  color: var(--blue);
+}
+
+.search-field {
+  width: min(360px, 100%);
+}
+
+.search-field input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #8d99a8;
+  background: #f8fafc;
+}
+
+.search-field input:focus {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+}
+
+.result-message {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.ticket-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 10px;
+}
+
+.ticket-card {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-left: 4px solid #8d99a8;
+  background: white;
+}
+
+.ticket-card[data-priority="Critical"] {
+  border-left-color: var(--red);
+}
+
+.ticket-card[data-priority="High"] {
+  border-left-color: var(--amber);
+}
+
+.ticket-card h3 {
+  margin: 9px 0 13px;
+  font-size: 1rem;
+}
+
+.ticket-meta,
+.ticket-owner {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.pill {
+  display: inline-block;
+  padding: 3px 7px;
+  border-radius: 999px;
+  color: #0043ce;
+  background: #edf5ff;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.empty-state {
+  padding: 42px;
+  border: 1px dashed #aab4c3;
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .topbar,
+  .status-panel,
+  .panel-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .metrics,
+  .summary {
+    grid-template-columns: 1fr;
+  }
+
+  .demo-badge {
+    align-self: flex-start;
+  }
+}

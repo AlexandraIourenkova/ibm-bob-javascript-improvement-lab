@@ -18,12 +18,11 @@ improve, test, and extend the application.
 
 You will use IBM Bob to:
 
-1. Explain unfamiliar JavaScript.
-2. Review a repository and prioritize problems.
-3. Improve performance while preserving behavior.
-4. Create and run automated tests.
-5. Add a feature using natural-language requirements.
-6. Verify AI-generated changes instead of accepting claims without evidence.
+1. Review a repository and prioritize problems.
+2. Improve performance while preserving behavior.
+3. Create and run automated tests.
+4. Add a feature using natural-language requirements.
+5. Verify AI-generated changes instead of accepting claims without evidence.
 
 ## Prerequisites
 
@@ -41,18 +40,6 @@ You will use IBM Bob to:
 
 No `npm install` is required. The starter application has no external
 dependencies.
-
-### Required experience
-
-You should be able to:
-
-- Open a project folder in an IDE.
-- Run a command in an integrated terminal.
-- Open a local web address.
-- Review a code diff with guidance from the presenter.
-
-The starter code is intentionally framework-free and contains explanatory
-comments so the group can focus on Bob's development workflow.
 
 ## Setup
 

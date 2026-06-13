@@ -29,7 +29,9 @@ You will use IBM Bob to:
 
 ### Required access and software
 
-- IBM Bob with an active account and IDE access.
+- IBM Bob IDE with an active account:
+  [download IBM Bob IDE](https://bob.ibm.com/download). If your workshop
+  instructor has not provided Bob access, download the **Trial** version.
 - A current Node.js LTS release: [Download Node.js](https://nodejs.org/en/download).
 - npm, which is installed with Node.js. See the
   [official Node.js and npm installation guide](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm/).

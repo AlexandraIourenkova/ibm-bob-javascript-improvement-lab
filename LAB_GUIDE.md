@@ -41,6 +41,20 @@ You will use IBM Bob to:
 No `npm install` is required. The starter application has no external
 dependencies.
 
+### Installing Node.js
+
+Use the standard prebuilt installer. A package manager such as Chocolatey is
+not required.
+
+- **Windows:** On the Node.js download page, find **Or get a prebuilt Node.js**,
+  select **Windows** and **x64** for most computers, then download and run the
+  **Windows Installer (.msi)**.
+- **macOS:** Select the correct architecture for your Mac, then download and
+  run the **macOS Installer (.pkg)**.
+
+The installer includes both Node.js and npm. Restart IBM Bob IDE after
+installation.
+
 ## Setup
 
 1. Open the lab folder in the IBM Bob IDE.
